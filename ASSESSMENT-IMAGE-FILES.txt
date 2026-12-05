@@ -1,0 +1,13 @@
+V3 ASSESSMENT IMAGE FILES
+
+Add your images to the assets folder using these exact filenames:
+
+1. assessment-quick-check.jpg
+2. assessment-team.jpg
+3. assessment-value-gap.jpg
+4. assessment-consultation.jpg
+
+The official ACUO logo is already included as:
+- acuo-logo.png
+
+No image URLs are required for these four assessment images.

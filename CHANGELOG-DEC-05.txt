@@ -1,0 +1,26 @@
+ACUO WEBSITE DRAFT — REQUESTED CONTENT UPDATE
+
+Preserved:
+- Existing overall homepage design and ACUO brand palette.
+- V3 Assessment page and its V3-specific styles and script files.
+- Existing 90-Day Execution Sprint page and offering.
+- Other non-requested sections and navigation routes.
+
+Updated:
+- Results labels renamed to Testimonials (existing #results route retained).
+- Homepage service introduction renamed How We Help.
+- Replaced the introduction paragraph with the exact user-supplied copy.
+- Homepage service cards now show all four offerings: Business Coaching & Advising, 90-Day Execution Sprint, Fractional / Interim CXO, and Special Projects.
+- Added “Sharpen Your Focus Through Experience” above People, Strategy, Execution, and Cash.
+- Replaced the Scaling Up paragraph with the exact live-site wording supplied by the user.
+- Added live-site Our Goal, How We Help, Advantage, complete testimonials, and CTA content to Business Coaching, Fractional CXO, and Special Projects pages.
+- Added the complete live-site testimonials collection to the 90-Day Execution Sprint page and the Testimonials page.
+- Applied restrained visual refinements using the existing ACUO brand colours.
+
+Assessment files were not edited in this update.
+
+
+Homepage end-of-page triggers (December 5, 2026)
+- Added a Scaling Up Assessment banner immediately after the homepage testimonials section. Its button opens assessments.html and includes the supplied headline, explanatory copy, and “The first assessment is FREE!” message.
+- Added a centered “View More” button directly beneath the assessment banner. It routes to the Resources page (#resources).
+- Added responsive styling for both calls to action using the ACUO brand palette; no assessment page files or V3 assessment functionality were changed.
